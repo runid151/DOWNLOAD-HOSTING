@@ -1,0 +1,2 @@
+HtVcgoY13t2a+S9QCgDtms8OmeuJ2posZCQc3KRpQ/KC67MK/ozbZ8Pvr1dO7yY/2kuP53K7xq0IGxPduIvnzA==
+{"version":"0.1.4","file":"Satchel-Setup-0.1.4.exe","size":7148700,"sha256":"90908e4f885776096b0c4a888964dd66a58d7e941311e01437a65a046e5cf3d7"}
