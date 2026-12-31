@@ -1,0 +1,2 @@
+2bUp5VeP0C3JMH2z+8orB7uhFdONX3klw6otppdzlpSnMLRt1HjVopwd2KFHviYqC0RPM8W3I1XIJaLJylvCLA==
+{"version":"0.1.2","file":"Byte-Setup-0.1.2.exe","size":3364864,"sha256":"b671fde23988785e1decf1b6f7ec88baace0012ff0833c97a0edb97201a45801"}
