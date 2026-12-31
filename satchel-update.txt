@@ -1,2 +1,2 @@
-KI+REMoihfRRuXbyoiN8hxOkgUYkowjpKUq26SRaN0dOBFFgw/lwwv4xJvP7EZwindWy/fl33b2zZ6pVpUbA9w==
-{"version":"0.1.6","file":"Satchel-Setup-0.1.6.exe","size":10776576,"sha256":"e600bc36fcfc3b5ce668ee5d8d40ba218ddb0b4358443cd4c555e8b89d4e903d"}
+XcL8dtTzE6a90fnhasgMNgvsf2LdWUtr5Ia6oVbOj3+xQsM2znVbq3w8l4nDvnVXrLDEX3l0OGH7ERFG+XkyEQ==
+{"version":"0.1.7","file":"Satchel-Setup-0.1.7.exe","size":10787840,"sha256":"0b5881c6507df41fa78488fa0a8f2a0108785eb6573b0014fc4ba9a5ec8fd744"}
