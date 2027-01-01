@@ -1,2 +1,2 @@
-ok/TPr6wzyHBAppEa78LfpikHWLwZqHt2VapG4xsP4K9cEAi27YMJTwL+NPOI9PX1ByvmbY5o0YnWkaZ8nE2Aw==
-{"version":"0.1.4","file":"Byte-Setup-0.1.4.exe","size":3394560,"sha256":"0bf1131adda2c8736354a0c8744b5e91c27883dcbdce2aff7869548832a5db62"}
+NPcKjTMcan86CPEjtpFW5mSzrebNmBjJT9Bhb/gTbDt1qt4BDk2GSGX9hSdn1ielB5MY0uIQ9igvVxbPIfn8KA==
+{"version":"0.1.5","file":"Byte-Setup-0.1.5.exe","size":3569152,"sha256":"436eabbd46848aebd37723829bc5292828901989aed272008f1747bd80efd5cc"}
